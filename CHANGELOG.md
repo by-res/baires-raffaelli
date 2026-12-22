@@ -1,5 +1,12 @@
 # Changelog
 
+## 3.0.4 – 2026-12-22
+- Three new citing works, each with page-level evidence (ev29–ev31): Jacobus et al., *The Making of Things* (Routledge, 2022; endnote 5 of the chapter "Frame" cites *The Fast Guide to Architectural Form*, pp. 33-36); Fernández Ortega, *Estrategias didácticas para mejorar la creatividad de los estudiantes de arquitectura* (Revista Paraguaya de Pedagogía 2(3), 2025, DOI 10.33996/rpp.v2i3.13); Bing Wang, doctoral dissertation, Harvard GSD, 2017 (cites Raffaelli & Antonini 2016, p. 78 and reference 59). Journal and issue nodes added for the Revista Paraguaya de Pedagogía.
+- New event: public meeting on the PEBA in Torre Annunziata (12/12/2026), where AVLA was presented, with three news pages (TorreSette 07/12 and 13/12/2026, UNITALSI 14/12/2026) as independent sources. Only the participants who are part of the AVLA project are linked as people.
+- Text edition: the published file `baires_raffaelli_dataset.txt` contained the whole dataset twice (upload error); it now contains a single copy (361 records). Turtle, N-Triples, JSON-LD and the merged Turtle were regenerated from the same graph and checked for isomorphism; SHACL validation reports no violations.
+- Link register: 6 rows added (checked 2026-12-22 or marked as not re-checked). Citation-evidence and events tables extended.
+- Not added: two short Instagram review videos of the books, pending their public links.
+
 ## 3.0.3 – 2026-10-28
 - WorldCat check (screenshots and pages read on 28/10/2026): OCLC numbers corrected and completed. 1151886440 is the English *Accessibility* edition and 1322054519 the Taiwan edition of *Form* (both had been attached to the English *Form* edition); OCLC numbers added for the Beijing edition (1511286356), *Fundamentals* (1437299399) and the PhD thesis (1508168248). Library counts are recorded only as dated notes in the provenance layer; the library lists are in `docs/data/csv/worldcat-libraries-2026-10-28.csv` (outside the graph).
 - Silvia Antonini is recorded as translator of the three English books (Form, Accessibility, Fundamentals) and no longer as illustrator (author's statement; WorldCat lists her as illustrator of *Form*, a catalogue error).
