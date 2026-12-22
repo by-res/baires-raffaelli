@@ -1,5 +1,5 @@
 # Baires Raffaelli - bibliographic, academic and authority control dataset (core graph)
-# Version 3.0.3 - 2026-10-28 - Turtle / RDF 1.1 - Schema.org + BIBFRAME 2.0 (+ local vocabulary brv:)
+# Version 3.0.4 - 2026-12-22 - Turtle / RDF 1.1 - Schema.org + BIBFRAME 2.0 (+ local vocabulary brv:)
 # License: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
 # Editorial notes (brv:dataQualityNote) and source-record ids (brv:sourceRecord) are in the companion
 # file baires-raffaelli-provenance.ttl; load both files to get the full graph.
@@ -274,7 +274,7 @@ brv:Verification a rdfs:Class ;
 :dataset a schema:Dataset ;
     schema:about :baires-raffaelli ;
     schema:creator :baires-raffaelli ;
-    schema:dateModified "2026-10-28"^^xsd:date ;
+    schema:dateModified "2026-12-22"^^xsd:date ;
     schema:datePublished "2026-10-25"^^xsd:date ;
     schema:description "Knowledge-graph dataset on the architect, researcher and author Baires Raffaelli: authority identifiers, degrees, research, books and translations, awards and projects, accessibility planning (PEBA, AVLA), citations and library holdings."@en ;
     schema:distribution [ a schema:DataDownload ;
@@ -316,7 +316,7 @@ brv:Verification a rdfs:Class ;
     schema:sameAs <https://doi.org/10.5281/zenodo.23647642>,
         <https://github.com/by-res/baires-raffaelli> ;
     schema:url <https://w3id.org/baires-raffaelli/> ;
-    schema:version "3.0.3" .
+    schema:version "3.0.4" .
 
 :emergency-house a schema:CreativeWork,
         schema:Product ;
@@ -577,14 +577,6 @@ brv:Verification a rdfs:Class ;
 :entry-railway-stations-2007 a bf:Work,
         schema:CreativeWork ;
     bf:contribution [ a bf:Contribution ;
-            bf:agent :baires-raffaelli ;
-            bf:role [ a bf:Role ;
-                    rdfs:label "lead designer" ] ],
-        [ a bf:Contribution ;
-            bf:agent :alberto-capitanucci ;
-            bf:role [ a bf:Role ;
-                    rdfs:label "consultant/collaborator" ] ],
-        [ a bf:Contribution ;
             bf:agent :michela-de-licio ;
             bf:role [ a bf:Role ;
                     rdfs:label "consultant/collaborator" ] ],
@@ -598,6 +590,14 @@ brv:Verification a rdfs:Class ;
                     rdfs:label "consultant/collaborator" ] ],
         [ a bf:Contribution ;
             bf:agent :gerardo-filocamo ;
+            bf:role [ a bf:Role ;
+                    rdfs:label "consultant/collaborator" ] ],
+        [ a bf:Contribution ;
+            bf:agent :baires-raffaelli ;
+            bf:role [ a bf:Role ;
+                    rdfs:label "lead designer" ] ],
+        [ a bf:Contribution ;
+            bf:agent :alberto-capitanucci ;
             bf:role [ a bf:Role ;
                     rdfs:label "consultant/collaborator" ] ] ;
     schema:alternateName "Modular Synergy: A Visionary Architectural Approach for Railway Stations" ;
@@ -978,6 +978,33 @@ brv:Verification a rdfs:Class ;
     brv:evidenceFile "ecd70709-image.jpg" ;
     brv:evidenceKind "book-photo" ;
     brv:pinpoint "photo of back cover" .
+
+:ev29 a brv:CitationEvidence ;
+    schema:description "Jacobus et al. (Routledge, 2022) cite 'The Fast Guide to Architectural Form' (BIS Publishers), pp. 33-36, in endnote 5 of the chapter 'Frame'."@en ;
+    schema:inLanguage "en" ;
+    brv:citedWork :work-form ;
+    brv:citingWork :cite-jacobus-making-of-things-2022 ;
+    brv:evidenceFile "9780367814991_previewpdf.pdf" ;
+    brv:evidenceKind "scholarly-citation" ;
+    brv:pinpoint "Chapter \"Frame\", endnote 5 (preview PDF)" .
+
+:ev30 a brv:CitationEvidence ;
+    schema:description "Fernández Ortega (2025) cites Raffaelli (2016) in the text, on the sixty forms of the book, and lists it in the references."@en ;
+    schema:inLanguage "es" ;
+    brv:citedWork :work-form ;
+    brv:citingWork :cite-fernandez-ortega-rpp-2025 ;
+    brv:evidenceFile "Art.03+Estrategias+didácticas+para+mejorar+la+creatividad.pdf" ;
+    brv:evidenceKind "scholarly-citation" ;
+    brv:pinpoint "PDF p. 4 (text); PDF p. 13 (references)" .
+
+:ev31 a brv:CitationEvidence ;
+    schema:description "Wang (2017) cites Raffaelli & Antonini 2016 for building form as a critical early design decision, and lists the book as reference 59."@en ;
+    schema:inLanguage "en" ;
+    brv:citedWork :work-form ;
+    brv:citingWork :cite-wang-harvard-2017 ;
+    brv:evidenceFile "WANG-DISSERTATION-2017.pdf" ;
+    brv:evidenceKind "scholarly-citation" ;
+    brv:pinpoint "Dissertation p. 78 (PDF p. 96); reference 59 on p. 126 (PDF p. 144)" .
 
 :giorgio-raffaelli a schema:Person ;
     owl:differentFrom :baires-raffaelli ;
@@ -1626,10 +1653,6 @@ brv:viaRecord a rdf:Property ;
     brv:verificationBasis "author-supplied-document" ;
     brv:verificationStatus "verified-secondary" .
 
-:alessio-petecchia a schema:Person ;
-    schema:description "Alessio Petecchia: person in the Baires Raffaelli knowledge graph; contributor to 'AVLA'. Not Baires Raffaelli himself."@en ;
-    schema:name "Alessio Petecchia" .
-
 :ance-lazio a schema:Organization ;
     schema:name "ANCE Lazio" .
 
@@ -1801,6 +1824,21 @@ brv:viaRecord a rdf:Property ;
             brv:source <https://www.ekedisy.gr/wp-content/uploads/2019/01/3%CE%BF-%CE%A3%CF%85%CE%BD%CE%AD%CE%B4%CF%81%CE%B9%CE%BF-%CE%92-%CF%84%CF%8C%CE%BC%CE%BF%CF%821.pdf> ] ;
     brv:verificationStatus "verified-primary" .
 
+:cite-fernandez-ortega-rpp-2025 a schema:ScholarlyArticle ;
+    schema:author [ a schema:Person ;
+            schema:name "Alberto Fernández Ortega" ] ;
+    schema:citation :work-form ;
+    schema:datePublished "2025"^^xsd:gYear ;
+    schema:description "Source document by Alberto Fernández Ortega (2025); discusses the sixty forms of 'The Fast Guide to Architectural Form' (Raffaelli 2016) in the text and lists the book in the references."@en ;
+    schema:inLanguage "es" ;
+    schema:isPartOf :issue-rpp-2-3 ;
+    schema:name "Estrategias didácticas para mejorar la creatividad de los estudiantes de arquitectura. Proyecto: Vivienda unifamiliar"@es ;
+    schema:pagination "1-13" ;
+    schema:sameAs <https://doi.org/10.33996/rpp.v2i3.13> ;
+    brv:verificationBasis "author-supplied-document" ;
+    brv:verificationNote "PDF supplied by the author; in-text citation and reference entry read directly. DOI printed on the article."@en ;
+    brv:verificationStatus "verified-primary" .
+
 :cite-gelfond-ahti-2020 a schema:ScholarlyArticle ;
     rdfs:seeAlso <https://www.researchgate.net/publication/346041708_Building_Arches_Typological_Potential_of_an_Architectural_Form> ;
     schema:author :anna-gelfond ;
@@ -1826,6 +1864,39 @@ brv:viaRecord a rdf:Property ;
         [ a brv:Verification ;
             brv:accessedOn "2026-10-25"^^xsd:date ;
             brv:source <https://www.researchgate.net/publication/346041708_Building_Arches_Typological_Potential_of_an_Architectural_Form> ] ;
+    brv:verificationStatus "verified-primary" .
+
+:cite-jacobus-making-of-things-2022 a schema:Book ;
+    schema:author [ a schema:Person ;
+            schema:name "Frank Jacobus" ],
+        [ a schema:Person ;
+            schema:name "Angela Carpenter" ],
+        [ a schema:Person ;
+            schema:name "Rachel Smith Loerts" ],
+        [ a schema:Person ;
+            schema:name "Justin M. Tucker" ],
+        [ a schema:Person ;
+            schema:name "Randal Dickinson" ] ;
+    schema:citation :work-form ;
+    schema:datePublished "2022"^^xsd:gYear ;
+    schema:description "Source document by Frank Jacobus, Angela Carpenter, Rachel Smith Loerts, Justin M. Tucker and Randal Dickinson (Routledge, 2022); endnote 5 of the chapter 'Frame' cites 'The Fast Guide to Architectural Form' by Baires Raffaelli, pp. 33-36."@en ;
+    schema:identifier [ a schema:PropertyValue ;
+            schema:description "ebk" ;
+            schema:propertyID "ISBN" ;
+            schema:value "9780367814991" ],
+        [ a schema:PropertyValue ;
+            schema:description "hbk" ;
+            schema:propertyID "ISBN" ;
+            schema:value "9780367415204" ],
+        [ a schema:PropertyValue ;
+            schema:description "pbk" ;
+            schema:propertyID "ISBN" ;
+            schema:value "9780367415198" ] ;
+    schema:name "The Making of Things: Modeling Processes and Effects in Architecture"@en ;
+    schema:publisher [ a schema:Organization ;
+            schema:name "Routledge" ] ;
+    brv:verificationBasis "author-supplied-document" ;
+    brv:verificationNote "Publisher preview PDF supplied by the author; endnote 5 read directly (cites the work as BIS Publishers, n.d.)."@en ;
     brv:verificationStatus "verified-primary" .
 
 :cite-park-metropolia-2022 a schema:Thesis ;
@@ -1889,6 +1960,20 @@ brv:viaRecord a rdf:Property ;
     brv:verification [ a brv:Verification ;
             brv:accessedOn "2026-10-25"^^xsd:date ;
             brv:source <http://www.urbanisticainformazioni.it/L-accessibilita-come-principio-criterio-progettuale-per-la-citta-di.html> ] ;
+    brv:verificationStatus "verified-primary" .
+
+:cite-wang-harvard-2017 a schema:Thesis ;
+    schema:author [ a schema:Person ;
+            schema:name "Bing Wang" ] ;
+    schema:citation :work-form ;
+    schema:datePublished "2017-10"^^xsd:gYearMonth ;
+    schema:description "Doctor of Design Studies dissertation by Bing Wang (Harvard Graduate School of Design, October 2017); cites Raffaelli & Antonini 2016, 'The Fast Guide to Architectural Form', on building form as an early design decision and in its reference list (no. 59)."@en ;
+    schema:name "Decision-Making Support in Early Design Stage for High Performance Naturally Ventilated Buildings"@en ;
+    schema:publisher [ a schema:Organization ;
+            schema:name "Harvard Graduate School of Design" ] ;
+    schema:sameAs <http://nrs.harvard.edu/urn-3:HUL.InstRepos:37735003> ;
+    brv:verificationBasis "author-supplied-document" ;
+    brv:verificationNote "PDF supplied by the author; in-text citation and reference list read directly."@en ;
     brv:verificationStatus "verified-primary" .
 
 :comune-albano a schema:GovernmentOrganization ;
@@ -2150,6 +2235,15 @@ brv:viaRecord a rdf:Property ;
     schema:name "Ottagono, no. 188 (March 2006)"@en ;
     brv:verificationBasis "orcid-record" ;
     brv:verificationNote "Listed in the author's ORCID record (work Baby Change)"@en ;
+    brv:verificationStatus "verified-secondary" .
+
+:issue-rpp-2-3 a schema:PublicationIssue ;
+    schema:datePublished "2025"^^xsd:gYear ;
+    schema:isPartOf :periodical-rpp ;
+    schema:issueNumber "3" ;
+    schema:name "Revista Paraguaya de Pedagogía, vol. 2, no. 3 (January-April 2025)"@es ;
+    brv:verificationBasis "author-supplied-document" ;
+    brv:verificationNote "Volume, issue and ISSN read on the header of the article PDF supplied by the author."@en ;
     brv:verificationStatus "verified-secondary" .
 
 :item-acc-berkeley a bf:Item,
@@ -3176,6 +3270,16 @@ brv:viaRecord a rdf:Property ;
     schema:issn "1342-6478" ;
     schema:name "JA - The Japan Architect" .
 
+:periodical-rpp a schema:Periodical ;
+    schema:identifier [ a schema:PropertyValue ;
+            schema:propertyID "ISSN" ;
+            schema:value "3105-4005" ] ;
+    schema:name "Revista Paraguaya de Pedagogía"@es ;
+    schema:url <https://pedagogiaparaguay.org> ;
+    brv:verificationBasis "author-supplied-document" ;
+    brv:verificationNote "Journal name, ISSN and site printed on the header of the article PDF supplied by the author."@en ;
+    brv:verificationStatus "verified-secondary" .
+
 :periodical-urbanistica-informazioni a schema:Periodical ;
     schema:name "Urbanistica Informazioni" ;
     schema:publisher :inu ;
@@ -3194,6 +3298,52 @@ brv:viaRecord a rdf:Property ;
     schema:recognizedBy :sapienza ;
     brv:verificationBasis "academic-record" ;
     brv:verificationNote "Sapienza thesis catalogue record (Sebina RMS02820805) and author documents"@en ;
+    brv:verificationStatus "verified-secondary" .
+
+:press-torresette-2026-12-07 a schema:NewsArticle ;
+    schema:about :event-torre-annunziata-2026-12-12 ;
+    schema:author [ a schema:Person ;
+            schema:name "Federica Faraone Mennella" ] ;
+    schema:datePublished "2026-12-07"^^xsd:date ;
+    schema:description "Announcement of the 12 December 2026 public meeting on the PEBA; names Baires Raffaelli as originator of AVLA and Alessio Petecchia as member of the AVLA design and development group."@en ;
+    schema:inLanguage "it" ;
+    schema:name "Torre Annunziata, abbattere le barriere per garantire i diritti: incontro pubblico sull'accessibilita'"@it ;
+    schema:publisher [ a schema:Organization ;
+            schema:name "TorreSette" ] ;
+    schema:url <https://www.torresette.news/attualita/2026/12/07/torre-annunziata-abbattere-le-barriere-per-garantire-i-diritti-incontro-pubblico-sull-accessibilita> ;
+    brv:verification [ a brv:Verification ;
+            brv:accessedOn "2026-12-22"^^xsd:date ;
+            brv:source <https://www.torresette.news/attualita/2026/12/07/torre-annunziata-abbattere-le-barriere-per-garantire-i-diritti-incontro-pubblico-sull-accessibilita> ] ;
+    brv:verificationStatus "verified-secondary" .
+
+:press-torresette-2026-12-13 a schema:NewsArticle ;
+    schema:about :event-torre-annunziata-2026-12-12 ;
+    schema:author [ a schema:Person ;
+            schema:name "Benni Gagliardi" ] ;
+    schema:datePublished "2026-12-13"^^xsd:date ;
+    schema:description "Post-event report; in the section on urban and digital accessibility, the architects Baires Raffaelli and Alessio Petecchia present AVLA, a tool developed with Sapienza University of Rome that measures the accessibility of spaces and estimates the cost of the interventions needed."@en ;
+    schema:inLanguage "it" ;
+    schema:name "Torre Annunziata, barriere architettoniche: la citta' chiede il PEBA, atteso da 40 anni"@it ;
+    schema:publisher [ a schema:Organization ;
+            schema:name "TorreSette" ] ;
+    schema:url <https://www.torresette.news/attualita/2026/12/13/torre-annunziata-barriere-architettoniche-la-citta-chiede-il-peba-atteso-da-40-anni> ;
+    brv:verification [ a brv:Verification ;
+            brv:accessedOn "2026-12-22"^^xsd:date ;
+            brv:source <https://www.torresette.news/attualita/2026/12/13/torre-annunziata-barriere-architettoniche-la-citta-chiede-il-peba-atteso-da-40-anni> ] ;
+    brv:verificationStatus "verified-secondary" .
+
+:press-unitalsi-2026-12-14 a schema:NewsArticle ;
+    schema:about :event-torre-annunziata-2026-12-12 ;
+    schema:datePublished "2026-12-14"^^xsd:date ;
+    schema:description "News item published on the UNITALSI website (text credited to lostrillone.it); the architects Baires Raffaelli and Alessio Petecchia present AVLA, developed with Sapienza University of Rome."@en ;
+    schema:inLanguage "it" ;
+    schema:name "Unitalsi di Torre Annunziata: da 40 anni si attende il piano contro le barriere architettoniche"@it ;
+    schema:publisher [ a schema:Organization ;
+            schema:name "UNITALSI" ] ;
+    schema:url <https://unitalsi.it/news-territorio/unitalsi-di-torre-annunziata-da-40-anni-si-attende-il-piano-contro-le-barriere-architettoniche/> ;
+    brv:verification [ a brv:Verification ;
+            brv:accessedOn "2026-12-22"^^xsd:date ;
+            brv:source <https://unitalsi.it/news-territorio/unitalsi-di-torre-annunziata-da-40-anni-si-attende-il-piano-contro-le-barriere-architettoniche/> ] ;
     brv:verificationStatus "verified-secondary" .
 
 :prisma-bruxelles a bf:Organization,
@@ -3407,6 +3557,10 @@ brv:viaRecord a rdf:Property ;
 :alessio-caccavale a schema:Person ;
     schema:description "Alessio Caccavale: person in the Baires Raffaelli knowledge graph; author or co-author of 'Progetto di Riqualificazione di Area Residenziale e Commerciale ubica…'. Not Baires Raffaelli himself."@en ;
     schema:name "Alessio Caccavale" .
+
+:alessio-petecchia a schema:Person ;
+    schema:description "Alessio Petecchia: person in the Baires Raffaelli knowledge graph; contributor to 'AVLA'. Not Baires Raffaelli himself."@en ;
+    schema:name "Alessio Petecchia" .
 
 :andrea-cerquiglini a bf:Person,
         schema:Person ;
@@ -3820,31 +3974,6 @@ brv:viaRecord a rdf:Property ;
     schema:description "Ali Javid: person in the Baires Raffaelli knowledge graph; translator of 'مبانی فرم'. Not Baires Raffaelli himself."@en ;
     schema:name "Ali Javid" .
 
-:avla a schema:CreativeWork,
-        schema:SoftwareApplication ;
-    schema:alternateName "Accessibility Verification Level Acknowledgment",
-        "Attestato Verifica Livello Accessibilità"@it ;
-    schema:applicationCategory "Accessibility assessment" ;
-    schema:author :baires-raffaelli ;
-    schema:contributor :alessio-petecchia,
-        :marco-ferrero,
-        :pancrazio-capoccia,
-        :stefano-sinibaldi ;
-    schema:creator :baires-raffaelli ;
-    schema:description "Multi-criteria weighted evaluation framework, quantitative index and software application for the objective quantification and certification of spatial accessibility levels in built environments (Buildings and Open Areas AVLA index). Features: certificate, PEBA processing, costs, real-time map."@en ;
-    schema:identifier [ a schema:PropertyValue ;
-            schema:propertyID "ORCID-work-type" ;
-            schema:value "trademark (2020)" ] ;
-    schema:name "AVLA"@en ;
-    schema:producer :dicea,
-        :saperi-co ;
-    schema:subjectOf :event-maker-faire-2024,
-        :event-maker-faire-rome-2022 ;
-    schema:url <https://www.baires.eu/avla/> ;
-    brv:verificationBasis "link-not-rechecked" ;
-    brv:verificationNote "A source link exists in the record but was not logged as checked in the last audit pass; recheck pending."@en ;
-    brv:verificationStatus "verified-primary" .
-
 :china-machine-press a bf:Organization,
         schema:Organization ;
     schema:alternateName "China Machine Press" ;
@@ -3915,6 +4044,26 @@ brv:viaRecord a rdf:Property ;
     schema:description "Dipartimento di Ingegneria Civile, Edile e Ambientale (DICEA), Sapienza Università di Roma: organisation in the Baires Raffaelli knowledge graph; producer of 'AVLA'."@en ;
     schema:name "Dipartimento di Ingegneria Civile, Edile e Ambientale (DICEA), Sapienza Università di Roma"@it ;
     schema:parentOrganization :sapienza .
+
+:event-torre-annunziata-2026-12-12 a schema:EducationEvent ;
+    schema:about :avla ;
+    schema:description "Public meeting on the PEBA (Piano di Eliminazione delle Barriere Architettoniche) held in Torre Annunziata (NA) on 12 December 2026, on the initiative of Sen. Orfeo Mazzella; Baires Raffaelli, originator of AVLA, presented the AVLA accessibility-level verification certificate together with Alessio Petecchia; the mayors of Piano di Sorrento and Pimonte described the approval of the PEBA in their municipalities."@en ;
+    schema:eventAttendanceMode schema:OfflineEventAttendanceMode ;
+    schema:inLanguage "it" ;
+    schema:location [ a schema:Place ;
+            schema:name "Oratorio Salesiano, Via Margherita di Savoia, Torre Annunziata (NA)" ] ;
+    schema:name "Quando l'accesso e' negato viene negato un diritto - Incontro pubblico sul P.E.B.A."@it ;
+    schema:organizer [ a schema:Person ;
+            schema:name "Orfeo Mazzella" ] ;
+    schema:performer :alessio-petecchia,
+        :baires-raffaelli ;
+    schema:startDate "2026-12-12T17:00:00+01:00"^^xsd:dateTime ;
+    schema:subjectOf :press-torresette-2026-12-07,
+        :press-torresette-2026-12-13,
+        :press-unitalsi-2026-12-14 ;
+    brv:verificationBasis "author-supplied-document" ;
+    brv:verificationNote "Poster supplied by the author; the event is also reported by three independent news pages (07.59, 07.60, 07.61), read on 2026-12-22."@en ;
+    brv:verificationStatus "verified-secondary" .
 
 :facolta-architettura-sapienza a schema:EducationalOrganization ;
     schema:name "Facoltà di Architettura 'Ludovico Quaroni', Sapienza Università di Roma"@it ;
@@ -4060,6 +4209,31 @@ brv:viaRecord a rdf:Property ;
     schema:description "Archstudio Luccioni s.r.l.: organisation in the Baires Raffaelli knowledge graph; project and coordination of 'Sports Hall, Passignano sul Trasimeno (PG)'."@en ;
     schema:name "Archstudio Luccioni s.r.l." ;
     brv:verificationStatus "self-published" .
+
+:avla a schema:CreativeWork,
+        schema:SoftwareApplication ;
+    schema:alternateName "Accessibility Verification Level Acknowledgment",
+        "Attestato Verifica Livello Accessibilità"@it ;
+    schema:applicationCategory "Accessibility assessment" ;
+    schema:author :baires-raffaelli ;
+    schema:contributor :alessio-petecchia,
+        :marco-ferrero,
+        :pancrazio-capoccia,
+        :stefano-sinibaldi ;
+    schema:creator :baires-raffaelli ;
+    schema:description "Multi-criteria weighted evaluation framework, quantitative index and software application for the objective quantification and certification of spatial accessibility levels in built environments (Buildings and Open Areas AVLA index). Features: certificate, PEBA processing, costs, real-time map."@en ;
+    schema:identifier [ a schema:PropertyValue ;
+            schema:propertyID "ORCID-work-type" ;
+            schema:value "trademark (2020)" ] ;
+    schema:name "AVLA"@en ;
+    schema:producer :dicea,
+        :saperi-co ;
+    schema:subjectOf :event-maker-faire-2024,
+        :event-maker-faire-rome-2022 ;
+    schema:url <https://www.baires.eu/avla/> ;
+    brv:verificationBasis "link-not-rechecked" ;
+    brv:verificationNote "A source link exists in the record but was not logged as checked in the last audit pass; recheck pending."@en ;
+    brv:verificationStatus "verified-primary" .
 
 :house-via-pascoli-foligno-2006 a bf:Work,
         schema:CreativeWork ;

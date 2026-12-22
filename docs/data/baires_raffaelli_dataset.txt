@@ -2,8 +2,8 @@
 BAIRES RAFFAELLI - BIBLIOGRAPHIC, ACADEMIC, AND AUTHORITY CONTROL DATASET
 Format: Structured Key-Value / Knowledge Graph Ingestion & RAG-Optimized Text
 Standards: Schema.org / BIBFRAME 2.0 / Linked Open Data (LOD) Compliant
-Version: 3.0.3
-Version Date: 2026-10-28
+Version: 3.0.4
+Version Date: 2026-12-22
 DOI: 10.5281/zenodo.23647642 (https://doi.org/10.5281/zenodo.23647642, all versions)
 License: Creative Commons Zero v1.0 Universal (CC0 1.0)
 Canonical Home: https://w3id.org/baires-raffaelli/
@@ -162,8 +162,8 @@ Based_On: <https://orcid.org/0009-0001-6673-2672> | <https://www.baires.eu/> | <
 Identifier: DOI: 10.5281/zenodo.23647642 <https://doi.org/10.5281/zenodo.23647642>
 Authority_URI: <https://doi.org/10.5281/zenodo.23647642> | <https://github.com/by-res/baires-raffaelli>
 Official_URL: <https://w3id.org/baires-raffaelli/>
-Version: 3.0.3
-Date_Modified: 2026-10-28
+Version: 3.0.4
+Date_Modified: 2026-12-22
 License: <https://creativecommons.org/publicdomain/zero/1.0/>
 Distribution: schema:contentUrl=<https://w3id.org/baires-raffaelli/data/baires-raffaelli.ttl>, schema:encodingFormat=text/turtle | schema:contentUrl=<https://w3id.org/baires-raffaelli/data/baires-raffaelli.jsonld>, schema:encodingFormat=application/ld+json | Key-value text edition for LLM ingestion | Provenance layer (editorial notes)
 Free_To_Access: true
@@ -1179,6 +1179,24 @@ Verified_Against: <https://www.comune.assisi.pg.it/amministrazione/documenti_e_d
 Area_Served: Assisi (PG), Italy
 
 
+[RECORD 06.05]
+Entity_ID: event-torre-annunziata-2026-12-12
+Entity_IRI: https://w3id.org/baires-raffaelli/id/event-torre-annunziata-2026-12-12
+Ontological_Type: schema:EducationEvent
+Name: Quando l'accesso e' negato viene negato un diritto - Incontro pubblico sul P.E.B.A.
+Description: Public meeting on the PEBA (Piano di Eliminazione delle Barriere Architettoniche) held in Torre Annunziata (NA) on 12 December 2026, on the initiative of Sen. Orfeo Mazzella; Baires Raffaelli, originator of AVLA, presented the AVLA accessibility-level verification certificate together with Alessio Petecchia; the mayors of Piano di Sorrento and Pimonte described the approval of the PEBA in their municipalities.
+Organizer: Sen. Orfeo Mazzella (promoter, as stated on the poster)
+Performer: Baires Raffaelli (baires-raffaelli) | Alessio Petecchia (alessio-petecchia)
+Start_Date: 2026-12-12T17:00:00+01:00
+Language: it
+Location: Oratorio Salesiano, Via Margherita di Savoia, Torre Annunziata (NA)
+About: AVLA (avla)
+Subject_Of: Torre Annunziata, abbattere le barriere per garantire i diritti: incontro pubblico sull'accessibilita' (press-torresette-2026-12-07) | Torre Annunziata, barriere architettoniche: la citta' chiede il PEBA, atteso da 40 anni (press-torresette-2026-12-13) | Unitalsi di Torre Annunziata: da 40 anni si attende il piano contro le barriere architettoniche (press-unitalsi-2026-12-14)
+Verification_Status: verified-secondary
+Verification_Basis: author-supplied-document
+Verification_Note: Poster supplied by the author; the event is also reported by three independent news pages (07.59, 07.60, 07.61), read on 2026-12-22.
+Attendance_Mode: schema:OfflineEventAttendanceMode
+
 [07. SCHOLARLY LITERATURE, COURSE ADOPTIONS, EVENTS AND CITATIONS]
 
 [RECORD 07.01]
@@ -1919,6 +1937,121 @@ Verification_Status: verified-secondary
 Verified_Against: <https://zhuanlan.zhihu.com/p/102063801> (accessed 2026-10-25)
 
 
+[RECORD 07.56]
+Entity_ID: cite-jacobus-making-of-things-2022
+Entity_IRI: https://w3id.org/baires-raffaelli/id/cite-jacobus-making-of-things-2022
+Ontological_Type: schema:Book
+Name: The Making of Things: Modeling Processes and Effects in Architecture
+Description: Source document by Frank Jacobus, Angela Carpenter, Rachel Smith Loerts, Justin M. Tucker and Randal Dickinson (Routledge, 2022); endnote 5 of the chapter 'Frame' cites 'The Fast Guide to Architectural Form' by Baires Raffaelli, pp. 33-36.
+Author: Frank Jacobus | Angela Carpenter | Rachel Smith Loerts | Justin M. Tucker | Randal Dickinson
+Date_Published: 2022
+Publisher: Routledge
+Cites: The Fast Guide to Architectural Form (work-form)
+Identifier: ISBN: 9780367415204 (hbk) | ISBN: 9780367415198 (pbk) | ISBN: 9780367814991 (ebk)
+Verification_Status: verified-primary
+Verification_Basis: author-supplied-document
+Verification_Note: Publisher preview PDF supplied by the author; endnote 5 read directly (cites the work as BIS Publishers, n.d.).
+
+[RECORD 07.57]
+Entity_ID: cite-fernandez-ortega-rpp-2025
+Entity_IRI: https://w3id.org/baires-raffaelli/id/cite-fernandez-ortega-rpp-2025
+Ontological_Type: schema:ScholarlyArticle
+Name: Estrategias didácticas para mejorar la creatividad de los estudiantes de arquitectura. Proyecto: Vivienda unifamiliar
+Description: Source document by Alberto Fernández Ortega (2025); discusses the sixty forms of 'The Fast Guide to Architectural Form' (Raffaelli 2016) in the text and lists the book in the references.
+Author: Alberto Fernández Ortega
+Date_Published: 2025
+Is_Part_Of: Revista Paraguaya de Pedagogía, vol. 2, no. 3 (January-April 2025) (issue-rpp-2-3)
+Cites: The Fast Guide to Architectural Form (work-form)
+Authority_URI: <https://doi.org/10.33996/rpp.v2i3.13>
+Language: es
+Verification_Status: verified-primary
+Verification_Basis: author-supplied-document
+Verification_Note: PDF supplied by the author; in-text citation and reference entry read directly. DOI printed on the article.
+Pagination: 1-13
+
+[RECORD 07.58]
+Entity_ID: cite-wang-harvard-2017
+Entity_IRI: https://w3id.org/baires-raffaelli/id/cite-wang-harvard-2017
+Ontological_Type: schema:Thesis
+Name: Decision-Making Support in Early Design Stage for High Performance Naturally Ventilated Buildings
+Description: Doctor of Design Studies dissertation by Bing Wang (Harvard Graduate School of Design, October 2017); cites Raffaelli & Antonini 2016, 'The Fast Guide to Architectural Form', on building form as an early design decision and in its reference list (no. 59).
+Author: Bing Wang
+Date_Published: 2017-10
+Publisher: Harvard Graduate School of Design
+Cites: The Fast Guide to Architectural Form (work-form)
+Authority_URI: <http://nrs.harvard.edu/urn-3:HUL.InstRepos:37735003>
+Verification_Status: verified-primary
+Verification_Basis: author-supplied-document
+Verification_Note: PDF supplied by the author; in-text citation and reference list read directly.
+
+[RECORD 07.59]
+Entity_ID: press-torresette-2026-12-07
+Entity_IRI: https://w3id.org/baires-raffaelli/id/press-torresette-2026-12-07
+Ontological_Type: schema:NewsArticle
+Name: Torre Annunziata, abbattere le barriere per garantire i diritti: incontro pubblico sull'accessibilita'
+Description: Announcement of the 12 December 2026 public meeting on the PEBA; names Baires Raffaelli as originator of AVLA and Alessio Petecchia as member of the AVLA design and development group.
+Author: Federica Faraone Mennella
+Publisher: TorreSette
+Date_Published: 2026-12-07
+Language: it
+About: Quando l'accesso e' negato viene negato un diritto - Incontro pubblico sul P.E.B.A. (event-torre-annunziata-2026-12-12)
+Official_URL: <https://www.torresette.news/attualita/2026/12/07/torre-annunziata-abbattere-le-barriere-per-garantire-i-diritti-incontro-pubblico-sull-accessibilita>
+Verification_Status: verified-secondary
+Verified_Against: <https://www.torresette.news/attualita/2026/12/07/torre-annunziata-abbattere-le-barriere-per-garantire-i-diritti-incontro-pubblico-sull-accessibilita> (accessed 2026-12-22)
+
+[RECORD 07.60]
+Entity_ID: press-torresette-2026-12-13
+Entity_IRI: https://w3id.org/baires-raffaelli/id/press-torresette-2026-12-13
+Ontological_Type: schema:NewsArticle
+Name: Torre Annunziata, barriere architettoniche: la citta' chiede il PEBA, atteso da 40 anni
+Description: Post-event report; in the section on urban and digital accessibility, the architects Baires Raffaelli and Alessio Petecchia present AVLA, a tool developed with Sapienza University of Rome that measures the accessibility of spaces and estimates the cost of the interventions needed.
+Author: Benni Gagliardi
+Publisher: TorreSette
+Date_Published: 2026-12-13
+Language: it
+About: Quando l'accesso e' negato viene negato un diritto - Incontro pubblico sul P.E.B.A. (event-torre-annunziata-2026-12-12)
+Official_URL: <https://www.torresette.news/attualita/2026/12/13/torre-annunziata-barriere-architettoniche-la-citta-chiede-il-peba-atteso-da-40-anni>
+Verification_Status: verified-secondary
+Verified_Against: <https://www.torresette.news/attualita/2026/12/13/torre-annunziata-barriere-architettoniche-la-citta-chiede-il-peba-atteso-da-40-anni> (accessed 2026-12-22)
+
+[RECORD 07.61]
+Entity_ID: press-unitalsi-2026-12-14
+Entity_IRI: https://w3id.org/baires-raffaelli/id/press-unitalsi-2026-12-14
+Ontological_Type: schema:NewsArticle
+Name: Unitalsi di Torre Annunziata: da 40 anni si attende il piano contro le barriere architettoniche
+Description: News item published on the UNITALSI website (text credited to lostrillone.it); the architects Baires Raffaelli and Alessio Petecchia present AVLA, developed with Sapienza University of Rome.
+Publisher: UNITALSI
+Date_Published: 2026-12-14
+Language: it
+About: Quando l'accesso e' negato viene negato un diritto - Incontro pubblico sul P.E.B.A. (event-torre-annunziata-2026-12-12)
+Official_URL: <https://unitalsi.it/news-territorio/unitalsi-di-torre-annunziata-da-40-anni-si-attende-il-piano-contro-le-barriere-architettoniche/>
+Verification_Status: verified-secondary
+Verified_Against: <https://unitalsi.it/news-territorio/unitalsi-di-torre-annunziata-da-40-anni-si-attende-il-piano-contro-le-barriere-architettoniche/> (accessed 2026-12-22)
+
+
+[RECORD 07.62]
+Entity_ID: issue-rpp-2-3
+Entity_IRI: https://w3id.org/baires-raffaelli/id/issue-rpp-2-3
+Ontological_Type: schema:PublicationIssue
+Name: Revista Paraguaya de Pedagogía, vol. 2, no. 3 (January-April 2025)
+Date_Published: 2025
+Issue: 3
+Is_Part_Of: Revista Paraguaya de Pedagogía (periodical-rpp)
+Verification_Status: verified-secondary
+Verification_Basis: author-supplied-document
+Verification_Note: Volume, issue and ISSN read on the header of the article PDF supplied by the author.
+
+[RECORD 07.63]
+Entity_ID: periodical-rpp
+Entity_IRI: https://w3id.org/baires-raffaelli/id/periodical-rpp
+Ontological_Type: schema:Periodical
+Name: Revista Paraguaya de Pedagogía
+Identifier: ISSN: 3105-4005
+Official_URL: <https://pedagogiaparaguay.org>
+Verification_Status: verified-secondary
+Verification_Basis: author-supplied-document
+Verification_Note: Journal name, ISSN and site printed on the header of the article PDF supplied by the author.
+
 [08. MULTIMEDIA]
 
 [RECORD 08.01]
@@ -2311,6 +2444,43 @@ Cited_Work: 建築造型速成指南 (work-form-zh-hant)
 Evidence_Kind: book-photo
 Pinpoint: photo of back cover
 Evidence_File: ecd70709-image.jpg
+
+
+[RECORD 10.29]
+Entity_ID: ev29
+Entity_IRI: https://w3id.org/baires-raffaelli/id/ev29
+Ontological_Type: brv:CitationEvidence
+Description: Jacobus et al. (Routledge, 2022) cite 'The Fast Guide to Architectural Form' (BIS Publishers), pp. 33-36, in endnote 5 of the chapter 'Frame'.
+Language: en
+Citing_Work: The Making of Things: Modeling Processes and Effects in Architecture (cite-jacobus-making-of-things-2022)
+Cited_Work: The Fast Guide to Architectural Form (work-form)
+Evidence_Kind: scholarly-citation
+Pinpoint: Chapter "Frame", endnote 5 (preview PDF)
+Evidence_File: 9780367814991_previewpdf.pdf
+
+[RECORD 10.30]
+Entity_ID: ev30
+Entity_IRI: https://w3id.org/baires-raffaelli/id/ev30
+Ontological_Type: brv:CitationEvidence
+Description: Fernández Ortega (2025) cites Raffaelli (2016) in the text, on the sixty forms of the book, and lists it in the references.
+Language: es
+Citing_Work: Estrategias didácticas para mejorar la creatividad de los estudiantes de arquitectura. Proyecto: Vivienda unifamiliar (cite-fernandez-ortega-rpp-2025)
+Cited_Work: The Fast Guide to Architectural Form (work-form)
+Evidence_Kind: scholarly-citation
+Pinpoint: PDF p. 4 (text); PDF p. 13 (references)
+Evidence_File: Art.03+Estrategias+didácticas+para+mejorar+la+creatividad.pdf
+
+[RECORD 10.31]
+Entity_ID: ev31
+Entity_IRI: https://w3id.org/baires-raffaelli/id/ev31
+Ontological_Type: brv:CitationEvidence
+Description: Wang (2017) cites Raffaelli & Antonini 2016 for building form as a critical early design decision, and lists the book as reference 59.
+Language: en
+Citing_Work: Decision-Making Support in Early Design Stage for High Performance Naturally Ventilated Buildings (cite-wang-harvard-2017)
+Cited_Work: The Fast Guide to Architectural Form (work-form)
+Evidence_Kind: scholarly-citation
+Pinpoint: Dissertation p. 78 (PDF p. 96); reference 59 on p. 126 (PDF p. 144)
+Evidence_File: WANG-DISSERTATION-2017.pdf
 
 
 [11. LIBRARY COPIES (BIBFRAME ITEMS)]
@@ -3961,4 +4131,4 @@ Description: Zampetti Costruzioni s.r.l.: organisation in the Baires Raffaelli k
 Verification_Status: self-published
 
 ====================================================================================================
-END OF DATASET - 349 records
+END OF DATASET - 361 records
